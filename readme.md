@@ -2,8 +2,8 @@
 
 ChatP2P es una aplicación de mensajería de escritorio descentralizada (Peer-to-Peer) construida con tecnologías web modernas. Diseñada con la estética **Fluent Design de Windows 11**, permite la comunicación segura y directa entre usuarios sin necesidad de servidores centrales.
 
-![ChatP2P Screenshot](./screenshot.png)
-*(Puedes subir una captura de pantalla a la carpeta raíz y llamarla screenshot.png para que se vea aquí)*
+<img width="2559" height="1386" alt="image" src="https://github.com/user-attachments/assets/59f14421-e741-45d1-a3f8-6b718b9b489f" />
+
 
 ## ✨ Características
 
